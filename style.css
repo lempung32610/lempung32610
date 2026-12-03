@@ -1909,38 +1909,36 @@ a:focus-visible {
 
 
 
-
 /* =========================================
    PUBLICATIONS PAGE
 ========================================= */
 
 
-/* 1. PUBLICATION PAGE HERO
+/* 1. PUBLICATIONS HERO
 ----------------------------------------- */
 
-.publication-page-hero {
+.publication-hero {
     background: var(--paper-dark);
     padding: 105px 0 110px;
     text-align: center;
 }
 
-.publication-page-intro {
+.publication-hero-content {
     max-width: 850px;
+    margin: 0 auto;
 }
 
-.publication-page-intro .eyebrow {
+.publication-hero .eyebrow {
     margin-bottom: 22px;
 }
 
-.publication-page-intro h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(46px, 6vw, 76px);
-    font-weight: 500;
+.publication-hero h1 {
+    font-size: clamp(48px, 6vw, 76px);
     line-height: 1.12;
     margin-bottom: 28px;
 }
 
-.publication-page-description {
+.publication-hero-description {
     max-width: 690px;
     margin: 0 auto;
     font-size: 15px;
@@ -1957,21 +1955,21 @@ a:focus-visible {
     padding: 110px 0;
 }
 
-.publication-page-heading {
+.publication-section-heading {
     max-width: 690px;
     margin: 0 auto 55px;
     text-align: center;
 }
 
-.publication-page-heading .eyebrow {
+.publication-section-heading .eyebrow {
     margin-bottom: 22px;
 }
 
-.publication-page-heading h2 {
+.publication-section-heading h2 {
     margin-bottom: 18px;
 }
 
-.publication-page-heading > p:last-child {
+.publication-section-heading > p:last-child {
     max-width: 600px;
     margin: 0 auto;
     font-size: 15px;
@@ -2076,7 +2074,7 @@ a:focus-visible {
 }
 
 
-/* 7. RESPONSIVE - TABLET
+/* 7. TABLET
 ----------------------------------------- */
 
 @media (max-width: 950px) {
@@ -2103,20 +2101,20 @@ a:focus-visible {
 }
 
 
-/* 8. RESPONSIVE - MOBILE
+/* 8. MOBILE
 ----------------------------------------- */
 
 @media (max-width: 650px) {
 
-    .publication-page-hero {
+    .publication-hero {
         padding: 75px 0;
     }
 
-    .publication-page-intro h1 {
+    .publication-hero h1 {
         font-size: 46px;
     }
 
-    .publication-page-description {
+    .publication-hero-description {
         font-size: 14px;
     }
 
@@ -2124,7 +2122,7 @@ a:focus-visible {
         padding: 70px 0;
     }
 
-    .publication-page-heading {
+    .publication-section-heading {
         margin-bottom: 35px;
     }
 
