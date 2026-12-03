@@ -1873,3 +1873,36 @@ a:focus-visible {
     }
 
 }
+
+
+
+/* ACTIVE NAVIGATION UNDERLINE */
+
+.main-nav a {
+    position: relative;
+    padding: 10px 0;
+    transition: var(--transition);
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--clay);
+    transition: width 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--clay);
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after {
+    width: 100%;
+}
