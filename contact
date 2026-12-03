@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact | LEMPUNG</title>
+
+  <meta name="description" content="Get in touch with LEMPUNG. Contact us about submissions, collaborations, ceramic art, writing and creative practice.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-container">
+
+      <a href="index.html" class="logo">
+        LEMPUNG<span>.</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="publications.html">Publications</a>
+        <a href="submission.html">Submission</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- CONTACT INTRODUCTION -->
+    <section class="contact-hero">
+
+      <div class="container contact-hero-content">
+
+        <p class="eyebrow">
+          GET IN TOUCH
+        </p>
+
+        <h1>
+          We'd love to hear from you.
+        </h1>
+
+        <p class="contact-intro">
+          Whether you have a question about submissions,
+          want to collaborate, or simply wish to share
+          thoughts about clay, story or slow practice —
+          feel free to reach out.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT CHANNELS -->
+    <section class="contact-details section-padding">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <p class="eyebrow">
+            CONNECT WITH US
+          </p>
+
+          <h2>
+            Find your way to LEMPUNG.
+          </h2>
+
+          <p>
+            You can reach us through email or follow our
+            social platforms for updates, open calls
+            and featured works.
+          </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+          <!-- EMAIL -->
+          <article class="contact-card">
+
+            <span class="contact-icon">✉</span>
+
+            <p class="contact-label">
+              EMAIL
+            </p>
+
+            <h3>
+              Write to us.
+            </h3>
+
+            <p>
+              For enquiries, submissions and general
+              correspondence.
+            </p>
+
+            <a
+              href="mailto:lempung.32610@gmail.com"
+              class="contact-link">
+              lempung.32610@gmail.com
+            </a>
+
+            <span class="contact-note">
+              We usually respond within a few days.
+            </span>
+
+          </article>
+
+
+          <!-- INSTAGRAM -->
+          <article class="contact-card">
+
+            <span class="contact-icon">◎</span>
+
+            <p class="contact-label">
+              INSTAGRAM
+            </p>
+
+            <h3>
+              Follow our journey.
+            </h3>
+
+            <p>
+              Discover updates, open calls, creative
+              works and moments from the LEMPUNG community.
+            </p>
+
+            <a
+              href="https://www.instagram.com/lempung.32610/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link">
+              @lempung.32610 ↗
+            </a>
+
+          </article>
+
+
+          <!-- FACEBOOK -->
+          <article class="contact-card">
+
+            <span class="contact-icon">f</span>
+
+            <p class="contact-label">
+              FACEBOOK
+            </p>
+
+            <h3>
+              Stay connected.
+            </h3>
+
+            <p>
+              Follow Lempung JS for announcements,
+              publication news and community updates.
+            </p>
+
+            <a
+              href="https://www.facebook.com/share/1Z9CmY5TKb/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link">
+              Lempung JS ↗
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- COLLABORATION SECTION -->
+    <section class="collaborate-section">
+
+      <div class="container collaborate-grid">
+
+        <div class="collaborate-content">
+
+          <p class="eyebrow">
+            COLLABORATE OR CONTRIBUTE
+          </p>
+
+          <h2>
+            Have something to share?
+          </h2>
+
+          <p>
+            If you're an artist, writer, educator or
+            researcher working with ceramics — in any
+            form or field — we'd be happy to hear from you.
+          </p>
+
+          <p>
+            LEMPUNG welcomes different voices, experiences
+            and perspectives that bring ceramic work
+            together with thoughtful writing.
+          </p>
+
+          <a href="submission.html" class="btn btn-primary">
+            Visit Submission Page
+          </a>
+
+        </div>
+
+
+        <div class="collaborate-image">
+
+          <img
+            src="images/contact-collaboration.jpg"
+            alt="Ceramic objects and creative work in a studio">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- JUST CURIOUS -->
+    <section class="curious-section">
+
+      <div class="container curious-content">
+
+        <p class="eyebrow">
+          JUST CURIOUS?
+        </p>
+
+        <h2>
+          No pressure. Just say hello.
+        </h2>
+
+        <p>
+          You can always reach out to ask something informal,
+          share an idea or simply let us know how LEMPUNG
+          resonates with you.
+        </p>
+
+        <a
+          href="mailto:lempung.32610@gmail.com"
+          class="text-link">
+          Send us an email →
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+
+        <a href="index.html" class="logo">
+          LEMPUNG<span>.</span>
+        </a>
+
+        <p>
+          Exploring ceramic art, culture, heritage,
+          design and research.
+        </p>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <h4>Explore</h4>
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="publications.html">Publications</a>
+        <a href="submission.html">Submission</a>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <h4>Connect</h4>
+
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/lempung.32610/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.facebook.com/share/1Z9CmY5TKb/" target="_blank" rel="noopener noreferrer">Facebook</a>
+
+      </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+      <p>
+        © <span id="current-year"></span> LEMPUNG.
+        All rights reserved.
+      </p>
+
+      <p>
+        Ceramic Art · Culture · Research
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <script>
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
