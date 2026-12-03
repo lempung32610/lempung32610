@@ -1552,3 +1552,324 @@ a:focus-visible {
     }
 
 }
+
+
+
+/* =========================================
+   EDITORIAL TEAM PAGE
+========================================= */
+
+
+/* EDITORIAL HERO */
+
+.editorial-hero {
+    background: var(--paper-dark);
+    padding: 105px 0 110px;
+    text-align: center;
+}
+
+.editorial-hero-content {
+    max-width: 850px;
+}
+
+.editorial-hero h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(46px, 6vw, 76px);
+    font-weight: 500;
+    line-height: 1.12;
+    margin-bottom: 28px;
+}
+
+.editorial-intro {
+    max-width: 690px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+
+/* INTRODUCTION */
+
+.editorial-introduction {
+    background: var(--white);
+    padding: 90px 0;
+}
+
+.editorial-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.editorial-intro-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.25;
+}
+
+.editorial-intro-text p {
+    font-size: 14px;
+    line-height: 1.95;
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.editorial-intro-text p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* TEAM SECTION */
+
+.team-section {
+    background: var(--paper);
+    padding: 100px 0 115px;
+}
+
+.team-section-heading {
+    max-width: 650px;
+    margin: 0 auto 60px;
+    text-align: center;
+}
+
+.team-section-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4vw, 48px);
+    margin-bottom: 18px;
+}
+
+.team-section-heading > p:last-child {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+
+/* TEAM CARD GRID */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+
+/* INDIVIDUAL TEAM CARD */
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    min-height: 300px;
+    padding: 25px 25px 30px;
+
+    background: var(--white);
+    border: 1px solid var(--line);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--light-clay);
+    box-shadow: 0 12px 30px rgba(50, 35, 20, 0.06);
+}
+
+
+/* CARD TOP */
+
+.team-card-top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.team-number {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+}
+
+.team-symbol {
+    font-size: 18px;
+    color: var(--light-clay);
+}
+
+
+/* MONOGRAM */
+
+.team-monogram {
+    width: 64px;
+    height: 64px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--paper-dark);
+    color: var(--clay);
+
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+
+/* TEAM ROLE AND NAME */
+
+.team-role {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+    color: var(--clay);
+
+    margin-bottom: 12px;
+}
+
+.team-card h3 {
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--ink);
+
+    margin-top: auto;
+}
+
+
+/* CLOSING SECTION */
+
+.editorial-closing {
+    background: var(--paper-dark);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.editorial-closing-content {
+    max-width: 720px;
+}
+
+.editorial-closing h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 5vw, 54px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.editorial-closing-content > p:not(.eyebrow) {
+    max-width: 600px;
+    margin: 0 auto 30px;
+
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   EDITORIAL TEAM RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .team-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .editorial-intro-grid {
+        gap: 45px;
+    }
+
+}
+
+
+@media (max-width: 850px) {
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .editorial-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .editorial-introduction {
+        padding: 75px 0;
+    }
+
+    .team-card {
+        min-height: 280px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .editorial-hero {
+        padding: 75px 0;
+    }
+
+    .editorial-hero h1 {
+        font-size: 46px;
+    }
+
+    .editorial-intro {
+        font-size: 14px;
+    }
+
+    .editorial-introduction {
+        padding: 65px 0;
+    }
+
+    .team-section {
+        padding: 70px 0;
+    }
+
+    .team-section-heading {
+        margin-bottom: 40px;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .team-card {
+        min-height: 240px;
+        padding: 25px;
+    }
+
+    .team-monogram {
+        width: 56px;
+        height: 56px;
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .team-card h3 {
+        font-size: 22px;
+    }
+
+    .editorial-closing {
+        padding: 75px 0;
+    }
+
+}
