@@ -1,17 +1,506 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Lempung is a Malaysian e-book publication exploring clay, ceramics, creativity and culture."><title>Lempung | Clay, Culture, Conversation</title><link rel="stylesheet" href="style.css"></head><body><header class="site-header"><div class="nav-wrap">
-<a class="brand" href="index.html">LEMPUNG<small>Clay · Culture · Conversation</small></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
-<nav id="main-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="submission.html">Submission</a><a href="current.html">Current</a><a href="archive.html">Archive</a><a href="editorial-team.html">Editorial Team</a><a href="events.html">Events</a><a href="contact.html">Contact</a></nav>
-</div></header>
-<main><section class="container hero"><div><span class="eyebrow">An independent Malaysian publication</span><h1>Stories shaped by clay and thought.</h1><p class="lead">A curated space for ceramicists, writers and thinkers to share works shaped by hand and heart.</p><p>Rooted in Malaysia, Lempung celebrates the meeting point of clay and creativity — inviting stories from the studio and beyond.</p><a class="btn" href="about.html">Discover Lempung</a></div><div class="hero-art" role="img" aria-label="Abstract clay vessel in warm earthy tones"></div></section>
-<section class="section"><div class="container"><div class="section-head"><div><span class="eyebrow">Beyond the object</span><h2>Many disciplines. One material.</h2></div><p>We welcome thoughtful work that explores clay and ceramics through different lenses.</p></div><div class="grid">
-<div class="card"><span class="number">01</span><h3>Art & design</h3><p>Visual art, craft, product design and industrial design.</p></div><div class="card"><span class="number">02</span><h3>Culture & society</h3><p>Archaeology, cultural heritage, anthropology and community practices.</p></div><div class="card"><span class="number">03</span><h3>Knowledge & technology</h3><p>Material science, education, manufacturing and construction technology.</p></div></div></div></section>
-<section class="section"><div class="container content-grid"><div><span class="eyebrow">Contribute</span><h2>Have a story to tell?</h2><p class="lead">Your work does not need to fit a single category. If it involves clay, ceramics or their context in a thoughtful way, we would love to hear from you.</p><a class="btn" href="submission.html">Submission guidelines</a></div><aside class="note"><h3>Current publication</h3><p>Lempung 2026 · Volume 2 is published.</p><a class="text-link" href="current.html">View the current issue →</a></aside></div></section></main><footer class="site-footer"><div class="container">
-<div class="footer-inner"><div><a class="brand" href="index.html" style="color:#f4e8d9">LEMPUNG</a><p>An independent Malaysian e-book publication exploring clay, ceramics and the stories around them.</p></div>
-<div><strong>Explore</strong><p><a href="about.html">About</a><a href="submission.html">Submit your work</a><a href="archive.html">Archive</a></p><strong>Connect</strong><p><a href="mailto:lempung.32610@gmail.com">Email</a><a href="contact.html">Contact</a></p></div></div>
-<div class="copyright">© 2026 Lempung. All rights reserved.</div></div></footer>
-<script>
-const toggle=document.querySelector('.menu-toggle');
-const nav=document.querySelector('#main-nav');
-if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});}
-</script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LEMPUNG | Ceramic Art, Culture & Research</title>
+
+    <meta name="description" content="LEMPUNG explores ceramics through art, design, heritage, culture, research and innovation.">
+
+    <meta name="theme-color" content="#f8f5ef">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">LEMPUNG<span>.</span></a>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="publication.html">Publications</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="submission.html">Submissions</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero container">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    CERAMIC ART · CULTURE · RESEARCH
+                </span>
+
+                <h1>
+                    Where clay<br>
+                    meets <span>conversation.</span>
+                </h1>
+
+                <p>
+                    LEMPUNG is a platform for exploring ceramics
+                    through art, design, heritage, culture,
+                    research and innovation.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn">
+                        Discover LEMPUNG
+                    </a>
+
+                    <a href="publication.html" class="btn btn-outline">
+                        Explore Publications
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1200&q=85"
+                    alt="Contemporary handmade ceramic pottery"
+                >
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="about-section">
+
+            <div class="container about-content">
+
+                <span class="section-label">
+                    ABOUT LEMPUNG
+                </span>
+
+                <h2>
+                    More than material.<br>
+                    A medium for expression.
+                </h2>
+
+                <p>
+                    Clay carries stories of people, places, traditions
+                    and transformation. LEMPUNG brings together
+                    perspectives from creative practice, academic
+                    inquiry and cultural exploration to examine the
+                    evolving world of ceramics.
+                </p>
+
+                <a href="about.html" class="text-link">
+                    Learn more about us →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPLORE AREAS -->
+        <section class="explore-section container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    EXPLORE
+                </span>
+
+                <h2>
+                    Perspectives on ceramics.
+                </h2>
+
+                <p>
+                    Discover the different disciplines, ideas and
+                    practices that shape the world of ceramics.
+                </p>
+
+            </div>
+
+
+            <div class="discipline-grid">
+
+                <article class="discipline-card">
+                    <span class="card-number">01</span>
+                    <h3>Art & Creativity</h3>
+                    <p>
+                        Artistic expression, contemporary ceramic
+                        practices and creative exploration.
+                    </p>
+                    <a href="articles.html" class="card-link">
+                        Explore →
+                    </a>
+                </article>
+
+
+                <article class="discipline-card">
+                    <span class="card-number">02</span>
+                    <h3>Design & Innovation</h3>
+                    <p>
+                        Material experimentation, product design,
+                        technology and innovative applications.
+                    </p>
+                    <a href="articles.html" class="card-link">
+                        Explore →
+                    </a>
+                </article>
+
+
+                <article class="discipline-card">
+                    <span class="card-number">03</span>
+                    <h3>Heritage & Culture</h3>
+                    <p>
+                        Traditional craftsmanship, cultural identity
+                        and the stories behind ceramic objects.
+                    </p>
+                    <a href="articles.html" class="card-link">
+                        Explore →
+                    </a>
+                </article>
+
+
+                <article class="discipline-card">
+                    <span class="card-number">04</span>
+                    <h3>Research & Knowledge</h3>
+                    <p>
+                        Academic research, material science,
+                        education and interdisciplinary knowledge.
+                    </p>
+                    <a href="articles.html" class="card-link">
+                        Explore →
+                    </a>
+                </article>
+
+
+                <article class="discipline-card">
+                    <span class="card-number">05</span>
+                    <h3>Architecture & Space</h3>
+                    <p>
+                        Ceramic materials in architecture,
+                        construction, interiors and the built environment.
+                    </p>
+                    <a href="articles.html" class="card-link">
+                        Explore →
+                    </a>
+                </article>
+
+
+                <article class="discipline-card">
+                    <span class="card-number">06</span>
+                    <h3>People & Practice</h3>
+                    <p>
+                        Artists, makers, researchers and communities
+                        contributing to ceramic practice.
+                    </p>
+                    <a href="articles.html" class="card-link">
+                        Explore →
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PUBLICATION -->
+        <section class="featured-section">
+
+            <div class="container featured-grid">
+
+                <div class="publication-cover">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1576021182211-9ea8dced3690?auto=format&fit=crop&w=900&q=85"
+                        alt="Ceramic artwork featured in LEMPUNG publication"
+                    >
+
+                </div>
+
+
+                <div class="featured-content">
+
+                    <span class="eyebrow">
+                        FEATURED PUBLICATION
+                    </span>
+
+                    <h2>
+                        Ideas shaped<br>
+                        through clay.
+                    </h2>
+
+                    <p>
+                        Explore perspectives, creative works and
+                        research that contribute to the understanding
+                        and appreciation of ceramics.
+                    </p>
+
+                    <a href="publication.html" class="btn">
+                        View Publications
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LATEST ARTICLES -->
+        <section class="articles-section container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    KNOWLEDGE & INSPIRATION
+                </span>
+
+                <h2>
+                    Stories worth exploring.
+                </h2>
+
+                <p>
+                    Ideas, perspectives and discoveries from
+                    the world of ceramics.
+                </p>
+
+            </div>
+
+
+            <div class="article-grid">
+
+                <article class="article-card">
+
+                    <div class="article-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=85"
+                            alt="Ceramic pottery making"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="article-content">
+
+                        <span class="article-category">
+                            CRAFT & HERITAGE
+                        </span>
+
+                        <h3>
+                            The enduring language of clay.
+                        </h3>
+
+                        <p>
+                            Exploring the relationship between
+                            traditional craftsmanship and contemporary
+                            ceramic expression.
+                        </p>
+
+                        <a href="articles.html" class="card-link">
+                            Read more →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="article-card">
+
+                    <div class="article-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=800&q=85"
+                            alt="Contemporary ceramic design"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="article-content">
+
+                        <span class="article-category">
+                            DESIGN & INNOVATION
+                        </span>
+
+                        <h3>
+                            Rethinking ceramics in contemporary design.
+                        </h3>
+
+                        <p>
+                            New ideas and approaches are expanding
+                            the possibilities of ceramic materials
+                            and applications.
+                        </p>
+
+                        <a href="articles.html" class="card-link">
+                            Read more →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="article-card">
+
+                    <div class="article-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=85"
+                            alt="Handcrafted ceramic objects"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="article-content">
+
+                        <span class="article-category">
+                            ART & CULTURE
+                        </span>
+
+                        <h3>
+                            Material, meaning and identity.
+                        </h3>
+
+                        <p>
+                            Understanding how ceramic objects
+                            communicate cultural values, memories
+                            and individual expression.
+                        </p>
+
+                        <a href="articles.html" class="card-link">
+                            Read more →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="section-footer">
+                <a href="articles.html" class="btn btn-outline">
+                    Explore All Articles
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- SUBMISSION CALL -->
+        <section class="submission-section">
+
+            <div class="container submission-content">
+
+                <span class="section-label">
+                    CONTRIBUTE TO LEMPUNG
+                </span>
+
+                <h2>
+                    Every idea has a story.
+                </h2>
+
+                <p>
+                    We welcome contributions, creative works,
+                    research and perspectives that expand
+                    conversations around ceramics.
+                </p>
+
+                <a href="submission.html" class="btn">
+                    Submit Your Work
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-about">
+
+                    <a href="index.html" class="footer-logo">
+                        LEMPUNG<span>.</span>
+                    </a>
+
+                    <p>
+                        Exploring ceramics through art, design,
+                        heritage, culture, research and innovation.
+                    </p>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Explore</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="publication.html">Publications</a></li>
+                        <li><a href="articles.html">Articles</a></li>
+                        <li><a href="submission.html">Submissions</a></li>
+                    </ul>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h3>Connect</h3>
+
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="submission.html">Contribute</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="current-year">2026</span> LEMPUNG.
+                    All rights reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script>
+        document.getElementById("current-year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
